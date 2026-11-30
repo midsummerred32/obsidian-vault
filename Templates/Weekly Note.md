@@ -55,17 +55,6 @@ tags:
 > - [ ] HIIT
 > - [ ] Flexibility
 
----
-
-## 📋 Weekly Backlog & Tasks
-### Academic / Work
-- [ ] 
-
-### Personal / Home
-- [ ] 
-
----
-
 ## 🔄 Weekly Review
 > [!note]- End-of-Week Reflection
 > **Wins & Highlights:**
