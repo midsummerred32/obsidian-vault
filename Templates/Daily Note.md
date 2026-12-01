@@ -1,11 +1,15 @@
 <%*
-// Parses YYYY-MM-DD from the filename; falls back to today if untitled
+// 1. Parse YYYY-MM-DD from the filename; fall back to today if untitled
 const date = moment(tp.file.title, "YYYY-MM-DD", true).isValid()
   ? moment(tp.file.title, "YYYY-MM-DD")
   : moment();
 
-// Maps each day of the week to your base workout schedule
-const schedule = {
+const dayName = date.format("dddd");
+const weekStr = date.format("YYYY-[W]WW");
+const weeklyPath = `Periodic Notes/Weekly/${weekStr}.md`;
+
+// 2. Fallback schedule if the weekly note doesn't exist yet or the row is left blank
+const defaultSchedule = {
   Monday: "Full Body Strength",
   Tuesday: "Active Rest",
   Wednesday: "Volleyball (Cardio)",
@@ -14,13 +18,27 @@ const schedule = {
   Saturday: "Active Rest",
   Sunday: "Volleyball (Cardio)"
 };
-const dayName = date.format("dddd");
-const todayWorkout = schedule[dayName];
+
+let todayWorkout = defaultSchedule[dayName];
+
+// 3. Read directly from Periodic Notes/Weekly/YYYY-[W]WW.md
+const weeklyFile = app.vault.getAbstractFileByPath(weeklyPath);
+
+if (weeklyFile) {
+  const content = await app.vault.read(weeklyFile);
+  // Matches the Markdown table row: | Monday | 12/01 | Exercise Name | [ ] |
+  const rowRegex = new RegExp(`^\\|\\s*${dayName}\\s*\\|[^|]*\\|\\s*([^|]+?)\\s*\\|`, "im");
+  const match = content.match(rowRegex);
+
+  if (match && match[1].trim() !== "") {
+    todayWorkout = match[1].trim();
+  }
+}
 -%>
 ---
 type: daily-note
 date: <% date.format("YYYY-MM-DD") %>
-week: "[[<% date.format("YYYY-[W]WW") %>]]"
+week: "[[<% weekStr %>]]"
 quarter: "<% date.format("YYYY-[Q]Q") %>"
 year: "<% date.format("YYYY") %>"
 workout_type: "<% todayWorkout %>"
@@ -31,7 +49,7 @@ tags:
 
 # <% date.format("dddd, MMMM D, YYYY") %>
 
-<< [[<% date.clone().subtract(1, 'days').format("YYYY-MM-DD") %>|Yesterday]] | [[<% date.format("YYYY-[W]WW") %>|Week <% date.format("WW") %>]] | [[<% date.clone().add(1, 'days').format("YYYY-MM-DD") %>|Tomorrow]] >>
+<< [[<% date.clone().subtract(1, 'days').format("YYYY-MM-DD") %>|Yesterday]] | [[<% weekStr %>|Week <% date.format("WW") %>]] | [[<% date.clone().add(1, 'days').format("YYYY-MM-DD") %>|Tomorrow]] >>
 
 > [!info] Today's Focus
 > - **Planned Workout:** <% todayWorkout %>
