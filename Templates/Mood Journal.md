@@ -4,18 +4,18 @@
 
 ### Emotions
 
-| Emotions | % Now | % Goal | % After |
-| :--- | :---: | :---: | :---: |
-| Sad, blue, depressed, down, unhappy | | | |
-| Anxious, worried, panicky, nervous, frightened | | | |
-| Guilty, remorseful, bad, ashamed | | | |
-| Inferior, worthless, inadequate, defective, incompetent | | | |
-| Lonely, unloved, unwanted, rejected, alone, abandoned | | | |
-| Embarrassed, foolish, humiliated, self-conscious | | | |
-| Hopeless, discouraged, pessimistic, despairing | | | |
-| Frustrated, stuck, thwarted, defeated | | | |
-| Angry, mad, resentful, annoyed, irritated, upset, furious | | | |
-| Other: | | | |
+| Emotions                                                  | % Now |
+| :-------------------------------------------------------- | :---: |
+| Sad, blue, depressed, down, unhappy                       |       |
+| Anxious, worried, panicky, nervous, frightened            |       |
+| Guilty, remorseful, bad, ashamed                          |       |
+| Inferior, worthless, inadequate, defective, incompetent   |       |
+| Lonely, unloved, unwanted, rejected, alone, abandoned     |       |
+| Embarrassed, foolish, humiliated, self-conscious          |       |
+| Hopeless, discouraged, pessimistic, despairing            |       |
+| Frustrated, stuck, thwarted, defeated                     |       |
+| Angry, mad, resentful, annoyed, irritated, upset, furious |       |
+| Other:                                                    |       |
 
 ### Thoughts
 
