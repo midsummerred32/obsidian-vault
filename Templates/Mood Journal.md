@@ -45,3 +45,15 @@
 > 10. **Blame:** You find fault instead of solving the problem.
 >     - *Self-Blame:* You blame yourself for something you weren't entirely responsible for.
 >     - *Other-Blame:* You blame others and overlook ways you contributed to the problem.
+
+> [!note]- 10 Ways to Untwist Your Thinking
+> 1. **Catch the Distortion:** Notice when you're having a distorted thought. Keep a thought journal and jot down thoughts that make you feel anxious or upset. Once you identify patterns, it's easier to challenge them.
+> 2. **Label the Type of Distortion:** Label the distortion (e.g., black-and-white thinking, personalizing). This helps separate you from the thought, reminding you that your mind is playing tricks.
+> 3. **Challenge with Evidence:** Ask yourself, "What's the evidence for and against this thought?" Gather all the facts like a detective.
+> 4. **Use "What Would I Tell a Friend?":** Imagine what you'd say to a friend in your position. Offer yourself the same kindness and balanced perspective you'd give them.
+> 5. **Replace All-or-Nothing Thinking with a Spectrum:** If you're thinking in extremes ("I'm either a success or a failure"), ask where you actually fall on the spectrum between these two extremes.
+> 6. **Focus on the Present:** Bring yourself back to the present moment by asking, "What is happening right now?" Grounding yourself in the here and now can reduce the power of anxious thoughts.
+> 7. **Practice Self-Compassion:** Instead of beating yourself up, remind yourself that everyone makes mistakes and you're doing the best you can. Challenge the inner critic with kindness.
+> 8. **Ask: Is This Thought Helpful?** Question whether the thought is serving you. If it's not helpful, let it go and replace it with something more constructive.
+> 9. **Try the Double Standard Technique:** Imagine speaking to someone you deeply care about (like a younger sibling or child). Treat yourself with the same love and understanding you'd offer them.
+> 10. **Shift Focus from Perfection to Progress:** Instead of focusing on being perfect, focus on progress. Celebrate small wins and acknowledge every step forward, no matter how small.
