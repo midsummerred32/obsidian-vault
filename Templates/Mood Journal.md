@@ -1,7 +1,5 @@
 ## Daily Mood Journal
 
-**Upsetting Event:** 
-
 ### Emotions
 
 | Emotions                                                  | % Now |
@@ -19,18 +17,18 @@
 
 ### Thoughts
 
-| # | Negative Thoughts | % Now | % After | Distortions | Positive Thoughts | % Belief |
-| :---: | :--- | :---: | :---: | :--- | :--- | :---: |
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
-| 6 | | | | | | |
-| 7 | | | | | | |
-| 8 | | | | | | |
-| 9 | | | | | | |
-| 10 | | | | | | |
+|  #  | Negative Thoughts | % Now | % After | Distortions | Positive Thoughts | % Belief |
+| :-: | :---------------- | :---: | :-----: | :---------- | :---------------- | :------: |
+|  1  |                   |       |         |             |                   |          |
+|  2  |                   |       |         |             |                   |          |
+|  3  |                   |       |         |             |                   |          |
+|  4  |                   |       |         |             |                   |          |
+|  5  |                   |       |         |             |                   |          |
+|  6  |                   |       |         |             |                   |          |
+|  7  |                   |       |         |             |                   |          |
+|  8  |                   |       |         |             |                   |          |
+|  9  |                   |       |         |             |                   |          |
+| 10  |                   |       |         |             |                   |          |
 
 > [!abstract]- Checklist of Cognitive Distortions
 > 1. **All-or-Nothing Thinking:** You view things in absolute, black-and-white categories.
