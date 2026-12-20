@@ -41,7 +41,7 @@ tags:
 | Sunday    | <% monday.clone().add(6, 'days').format("MM/DD") %> |          |
 
 > [!success] Requirements
-> - [ ] Full Body Strength (1/2)
+> - [ ] Full Body Strength
 > - [ ] Cardio
 > - [ ] HIIT
 > - [ ] Flexibility
